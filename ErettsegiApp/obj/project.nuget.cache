@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "g0rAoLTcp1HVR0D77Kaj48niRYwOeezX3zqUpBjGn367IfZ6TZYMPwcaWJS99hw3Sy8H9iijS8/gWFX0U31rag==",
+  "success": true,
+  "projectFilePath": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\ErettsegiApp.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\sando\\.nuget\\packages\\microsoft.data.sqlite\\10.0.6\\microsoft.data.sqlite.10.0.6.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\microsoft.data.sqlite.core\\10.0.6\\microsoft.data.sqlite.core.10.0.6.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\sqlitepclraw.bundle_e_sqlite3\\2.1.11\\sqlitepclraw.bundle_e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\sqlitepclraw.core\\2.1.11\\sqlitepclraw.core.2.1.11.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\sqlitepclraw.lib.e_sqlite3\\2.1.11\\sqlitepclraw.lib.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\sqlitepclraw.provider.e_sqlite3\\2.1.11\\sqlitepclraw.provider.e_sqlite3.2.1.11.nupkg.sha512",
+    "C:\\Users\\sando\\.nuget\\packages\\system.memory\\4.5.3\\system.memory.4.5.3.nupkg.sha512"
+  ],
+  "logs": []
+}

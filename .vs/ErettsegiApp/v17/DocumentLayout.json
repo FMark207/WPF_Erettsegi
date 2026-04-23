@@ -1,0 +1,86 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|c:\\users\\sando\\source\\repos\\erettsegiapp\\erettsegiapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|solutionrelative:erettsegiapp\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|c:\\users\\sando\\source\\repos\\erettsegiapp\\erettsegiapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|solutionrelative:erettsegiapp\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|c:\\users\\sando\\source\\repos\\erettsegiapp\\erettsegiapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|solutionrelative:erettsegiapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|c:\\users\\sando\\source\\repos\\erettsegiapp\\erettsegiapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E97624A7-F2B8-42C9-8CF9-BE581EC7365D}|ErettsegiApp\\ErettsegiApp.csproj|solutionrelative:erettsegiapp\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "ErettsegiApp\\MainWindow.xaml",
+              "ToolTip": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\MainWindow.xaml",
+              "RelativeToolTip": "ErettsegiApp\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T06:02:56.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "ErettsegiApp\\MainWindow.xaml.cs",
+              "ToolTip": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\MainWindow.xaml.cs",
+              "RelativeToolTip": "ErettsegiApp\\MainWindow.xaml.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T06:02:55.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\App.xaml",
+              "RelativeDocumentMoniker": "ErettsegiApp\\App.xaml",
+              "ToolTip": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\App.xaml",
+              "RelativeToolTip": "ErettsegiApp\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-04-16T05:54:56.301Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "ErettsegiApp\\AssemblyInfo.cs",
+              "ToolTip": "C:\\Users\\sando\\source\\repos\\ErettsegiApp\\ErettsegiApp\\AssemblyInfo.cs",
+              "RelativeToolTip": "ErettsegiApp\\AssemblyInfo.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-16T05:54:55.492Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
